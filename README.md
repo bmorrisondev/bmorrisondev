@@ -1,36 +1,27 @@
-Hi 👋 My name is Brian Morrison II
-==================================
+## Hi, I'm Brian Morrison II
 
-Building cool stuff with JavaScript • Dev Ed at Clerk
-----------------------------------------------
+I'm a self-taught software engineer in Illinois. I've spent 15+ years working across infrastructure, backend, full-stack engineering, and developer education.
 
-*   🌍  I'm based in Kentucky
-*   ✉️  You can contact me at [brian@brianmorrison.me](mailto:brian@brianmorrison.me)
-*   🚀  I'm currently working on [GuardianForge](http://guardianforge.net)
-*   🤝  I'm open to collaborating on podcasts, live streams, and content consulting
+Right now I'm a **Senior Software Engineer at Homerun Presales**, working in Go and Vue.js on a small team that ships software to 50+ tenants. Most of my focus there has been release practices, testing, CI, and observability, including a Datadog rollout.
 
-### Skills 
-<p align="left">
-<a href="https://go.dev/doc/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/go-colored.svg" width="36" height="36" alt="Go" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-<a href="https://svelte.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/svelte-colored.svg" width="36" height="36" alt="Svelte" /></a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
-<a href="https://graphql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/graphql-colored.svg" width="36" height="36" alt="GraphQL" /></a>
-</p>
-                    
-### Socials
+Before that I spent a few years helping developers adopt products as a Developer Educator at **PlanetScale** (2022–2024) and **Clerk** (2024–2026). That work was mostly sample apps, SDK examples, and guides.
 
-<p align="left">          
-<a href="https://discord.com/users/brianmmdev" target="_blank" rel="noreferrer" style="padding-right: 2px;"> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /> </a> <a href="https://brianmmdev.hashnode.dev" target="_blank" rel="noreferrer" style="padding-right: 2px;"> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/hashnode.svg" width="32" height="32" /> </a> <a href="http://www.instagram.com/brianmmdev" target="_blank" rel="noreferrer" style="padding-right: 2px;"> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </a> <a href="https://www.linkedin.com/in/brianmmdev" target="_blank" rel="noreferrer" style="padding-right: 2px;"> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </a> <a href="https://www.twitter.com/brianmmdev" target="_blank" rel="noreferrer" style="padding-right: 2px;"> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </a> <a href="https://www.youtube.com/@brianmmdev" target="_blank" rel="noreferrer" style="padding-right: 2px;"> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" /> </a>
-</p>
+These days I'm most interested in product engineering and applied AI, and in working directly with the people who use the software.
 
-### Badges
+### What I'm building
 
-<b>My GitHub Stats</b>
+- **Coalesce Fitness**: my main project. It's a native iPhone and Apple Watch app built with Swift/SwiftUI on a Convex backend, with AI features exposed through an MCP server.
+- **[@brianmmdev/clerk-expo-ui](https://github.com/bmorrisondev/clerk-expo-ui)**: Clerk auth UI components (beta) for Expo / React Native ([npm](https://www.npmjs.com/package/@brianmmdev/clerk-expo-ui)).
+- **Agent tooling**: small Go tools for my own workflow, like **monarch** (a TUI for managing Cursor Agent CLI sessions) and **Porthole** (a TUI for browsing remote tmux sessions over SSH).
 
-<a href="http://www.github.com/bmorrisondev"><img src="https://github-readme-stats.vercel.app/api?username=bmorrisondev&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="bmorrisondev's GitHub stats" /></a>
+### Tools I use
 
-### Support Me
+Go · C#/.NET · TypeScript · Node · React · Vue.js · GraphQL · PostgreSQL · Swift/SwiftUI · Convex · Claude API · cloud infra & APIs
 
-<a href="https://www.buymeacoffee.com/brianmmdev"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200" /></a>
+I also run my own infrastructure at home.
+
+### Elsewhere
+
+[brianmorrison.me](https://brianmorrison.me) · [LinkedIn](https://www.linkedin.com/in/brianmmdev) · [X](https://x.com/brianmmdev)
+
+Off the clock I make gaming videos as **Exile After Work**.
