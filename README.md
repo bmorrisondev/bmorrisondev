@@ -8,9 +8,20 @@ Before that I spent a few years helping developers adopt products as a Developer
 
 These days I'm most interested in product engineering and applied AI, and in working directly with the people who use the software.
 
-### What I'm building
+### Coalesce Fitness
 
-- **Coalesce Fitness**: my main project. It's a native iPhone and Apple Watch app built with Swift/SwiftUI on a Convex backend, with AI features exposed through an MCP server.
+**[coalescefitness.com](https://coalescefitness.com)** · currently in TestFlight beta
+
+Coalesce is my main project. It's for people who do a mix of training, like lifting, running, climbing, and classes, and it plans all of it as one week with one shared recovery budget. Nutrition targets move with the training.
+
+- **Stack:** native iPhone and Apple Watch apps with widgets in Swift/SwiftUI, a Convex backend, Clerk for auth, and the Claude API behind the generative features.
+- **Training model:** each discipline gets an AI-generated profile of which body systems it loads and what's still fatigued the next day. The weekly planner uses that profile to avoid stacking load on the same system, and it calls out goals that compete for recovery.
+- **Weekly rollover:** next week is built from what actually happened, using logged sessions, RPE, notes, and HealthKit data like sleep, HRV, and resting heart rate.
+- **Nutrition:** daily calorie and macro targets are sized to that day's sessions and come with a plain-language reason. Food logging covers USDA search, barcode scanning, nutrition-label photos, and free-text estimates.
+- **AI changes:** the AI proposes changes and you review them before anything applies. The same operations are exposed to outside agents through an MCP server and to Shortcuts/Siri through App Intents. Both run through one shared backend contract, so they get the same auth and validation checks.
+
+### Other things I'm building
+
 - **[@brianmmdev/clerk-expo-ui](https://github.com/bmorrisondev/clerk-expo-ui)**: Clerk auth UI components (beta) for Expo / React Native ([npm](https://www.npmjs.com/package/@brianmmdev/clerk-expo-ui)).
 - **Agent tooling**: small Go tools for my own workflow, like **monarch** (a TUI for managing Cursor Agent CLI sessions) and **Porthole** (a TUI for browsing remote tmux sessions over SSH).
 
