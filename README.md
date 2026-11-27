@@ -23,7 +23,7 @@ Coalesce is my main project. It's for people who do a mix of training, like lift
 ### Other things I'm building
 
 - **[@brianmmdev/clerk-expo-ui](https://github.com/bmorrisondev/clerk-expo-ui)**: Clerk auth UI components (beta) for Expo / React Native ([npm](https://www.npmjs.com/package/@brianmmdev/clerk-expo-ui)).
-- **Agent tooling**: small Go tools for my own workflow, like **monarch** (a TUI for managing Cursor Agent CLI sessions) and **Porthole** (a TUI for browsing remote tmux sessions over SSH).
+- **Porthole**: a Go TUI for browsing and attaching to remote tmux sessions over SSH, built for my own workflow.
 
 ### Tools I use
 
@@ -35,4 +35,4 @@ I also run my own infrastructure at home.
 
 [brianmorrison.me](https://brianmorrison.me) · [LinkedIn](https://www.linkedin.com/in/brianmmdev) · [X](https://x.com/brianmmdev)
 
-Off the clock I make gaming videos as **Exile After Work**.
+Off the clock I make gaming videos as **[Exile After Work](https://www.youtube.com/@exileafterwork)**.
